@@ -364,7 +364,7 @@ begin
     Base := ExtractFileName(F);
     LBase := LowerCase(Base);
     for I := Low(Comps) to High(Comps) do
-        if Length(Low) > Length(Comps[I]) then
+        if Length(LBase) > Length(Comps[I]) then
             if Copy(LBase, Length(LBase) - Length(Comps[I]) + 1, Length(Comps[I])) = Comps[I] then
             begin
                 Suffix := Copy(Base, Length(Base) - Length(Comps[I]) + 2, MaxInt);
